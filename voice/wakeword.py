@@ -12,7 +12,7 @@ def detect_wake_word():
             source
         )
 
-        print("Waiting for wake word: 'Hey NOVA'...")
+        print("Waiting for wake word: 'NOVA'...")
 
         while True:
 
@@ -29,7 +29,7 @@ def detect_wake_word():
 
                 print("Heard:", text)
 
-                if "hey nova" in text:
+                if "nova" in text:
 
                     print("Wake word detected!")
 
